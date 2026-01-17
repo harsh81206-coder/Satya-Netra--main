@@ -1,0 +1,3 @@
+"""
+SATYA NETRA - Core Configuration
+"""

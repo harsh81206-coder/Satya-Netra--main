@@ -1,0 +1,7 @@
+{
+  "name": "Satya Netra",
+  "description": "An AI-powered cybersecurity dashboard for deepfake detection and digital safety surveillance. Features real-time monitoring, media analysis, and role-based access control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

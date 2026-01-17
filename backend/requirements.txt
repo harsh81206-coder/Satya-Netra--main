@@ -1,0 +1,20 @@
+# SATYA NETRA - Backend Dependencies
+# CPU-only, no GPU required
+
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Computer Vision
+opencv-python==4.8.1.78
+Pillow==10.1.0
+numpy==1.24.3
+
+# Deep Learning (CPU-only)
+torch==2.1.0
+torchvision==0.16.0
+
+# Note: torch and torchvision are large packages
+# For CPU-only installation, you may want to use:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
